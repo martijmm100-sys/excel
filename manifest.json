@@ -1,0 +1,17 @@
+{
+  "name": "Excel Ladder — Climb to Excel Mastery",
+  "short_name": "Excel Ladder",
+  "description": "An arcade learning game that takes you from zero to advanced Microsoft 365 Excel mastery, themed after Little River Canyon, Alabama.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07171f",
+  "theme_color": "#07171f",
+  "categories": ["education", "productivity", "games"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
